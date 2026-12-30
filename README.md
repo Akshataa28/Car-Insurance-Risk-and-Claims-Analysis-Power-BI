@@ -9,7 +9,7 @@ An interactive Power BI dashboard analyzing insurance policies to identify claim
 - Data Cleaning and Transformation
 
 ## Dataset Used
-
+<a href="https://github.com/Akshataa28/Car-Insurance-Risk-and-Claims-Analysis-Power-BI/blob/main/insurance_policies_data.xlsx">Dataset</a>
 
 ## Features
 
